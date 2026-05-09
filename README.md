@@ -4,4 +4,4 @@ And this is my first step towards it. I'm trying to understand the CSS fundament
 For this project I made a business card and I took my favorite marvel character as a inspiration, Matt Murdock or Daredevil.
 
 See the preview:
-synthesisblaze.github.io. 
+[synthesisblaze.github.io. ](https://synthesisblaze.github.io/Business-Card/)
